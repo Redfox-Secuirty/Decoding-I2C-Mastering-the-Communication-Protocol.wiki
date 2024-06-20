@@ -120,7 +120,7 @@ Explore the inner workings of your router through a visual journey focusing on t
 
 ### **Comparison with SPI Communication**
 
-![Screenshot 2024-06-20 160206](https://github.com/Redfox-Secuirty/Decoding-I2C-Mastering-the-Communication-Protocol/assets/173128884/29888670-8baf-476d-aac8-020a1884bc0a)
+![Screenshot 2024-06-20 160341](https://github.com/Redfox-Secuirty/Decoding-I2C-Mastering-the-Communication-Protocol/assets/173128884/2ea17c10-073c-4cfa-b3f7-47be03e30cd5)
 
 ### **TL;DR**
 
